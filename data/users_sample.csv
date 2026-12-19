@@ -1,0 +1,15 @@
+name,email
+Aarav Patel,aarav.patel@example.com
+  Sneha Kulkarni  ,  Sneha.Kulkarni@Example.COM  
+Rohan Deshmukh,rohan.deshmukh@example.org
+,missing.name@example.com
+Ananya Joshi,
+Vikram Nair,not-an-email
+Meera Iyer,meera.iyer@example.com
+Aarav Duplicate Case,AARAV.PATEL@EXAMPLE.COM
+Kabir Verma,kabir.verma@domain_missing_dot
+Priya Sharma,priya.sharma@security-lab.io
+Aditya Rao,@nodomain.org
+Neha Gokhale,neha..gokhale@example.com
+Siddharth Menon,siddharth.menon@example.net
+Invalid Extra Cols,extra@example.com,unexpected_column

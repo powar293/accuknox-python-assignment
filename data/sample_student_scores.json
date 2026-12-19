@@ -1,0 +1,55 @@
+{
+  "dataset_notice": "Sample student test-score dataset served via local REST API for assignment verification; not fetched from an external live university system.",
+  "students": [
+    {
+      "student_id": "STU-101",
+      "name": "Aarav Deshmukh",
+      "scores": {"Python": 92, "Linux_OS": 88, "Networking": 85, "AI_Security": 95}
+    },
+    {
+      "student_id": "STU-102",
+      "name": "Sneha Kulkarni",
+      "scores": {"Python": 84, "Linux_OS": null, "Networking": 79, "AI_Security": 88}
+    },
+    {
+      "student_id": "STU-103",
+      "name": "Rohan Patil",
+      "scores": {"Python": 76, "Linux_OS": 71, "Networking": 108, "AI_Security": 74}
+    },
+    {
+      "student_id": "STU-104",
+      "name": "Ananya Joshi",
+      "scores": {"Python": 95, "Linux_OS": 91.5, "Networking": 89, "AI_Security": 93}
+    },
+    {
+      "student_id": "STU-105",
+      "name": "Vikram Nair",
+      "scores": {"Python": 64, "Linux_OS": "N/A", "Networking": 68, "AI_Security": 62}
+    },
+    {
+      "student_id": "STU-106",
+      "name": "Meera Iyer",
+      "scores": {"Python": 87, "Linux_OS": 83, "Networking": -5, "AI_Security": 90}
+    },
+    {
+      "student_id": "STU-107",
+      "name": "Kabir Verma",
+      "scores": {"Python": 79, "Linux_OS": 82, "Networking": 77, "AI_Security": 80}
+    },
+    {
+      "student_id": "STU-108",
+      "name": "Priya Sharma",
+      "scores": {"Python": 91, "Linux_OS": 89, "Networking": 94, "AI_Security": true}
+    },
+    {
+      "student_id": "STU-109",
+      "name": "Aditya Rao",
+      "scores": {"Python": null, "Linux_OS": "absent", "Networking": 120, "AI_Security": -1}
+    },
+    {
+      "student_id": "STU-110",
+      "name": "Neha Gokhale",
+      "scores": {"Python": 73, "Linux_OS": 75, "Networking": 70, "AI_Security": 78}
+    }
+  ]
+}
